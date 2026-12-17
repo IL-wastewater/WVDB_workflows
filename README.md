@@ -17,6 +17,9 @@ This repo provides nextflow workflows for processing deep metagenomic sequencing
 <img src="assets/viral_metagenomics_workflow.png" width="250" alt="workflow12 diagram" />
 
 ## Workflow 3: Generating a deduplicated database of viral genomes
+
+NOTE: this workflow has now been replaced with [wvdb-build](https://github.com/rosekantor/wvdb/tree/main/wvdb-build)
+
 * near-complete viral genomes are selected from workflow 2 outputs
 * genomes are clustered to 95% identity and 85% alignment coverage with vclust
 * cluster centroid genomes are trimmed to remove sequences possibly resulting from misassemblies
